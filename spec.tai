@@ -23,16 +23,17 @@ c = true // mutable boolean, it's default value is true because of how it's been
 
 // constant variables (e.g UPPERCASE for constant)
 S = 1 // constant int32 
-E = 1.0 // constant float32
-P = "" // constant string
-L = '' // constant char
-C = false // constant boolean, it's default value is false because of how it's inited (declared as false at defintion site)
+P = 1.0 // constant float32
+E = "" // constant string
+C = '' // constant char
+Z = false // constant boolean, it's default value is false because of how it's inited (declared as false at defintion site)
 
 
 // operators
 
 = // assignment
 == // comparison
+!= // not equal to
 + // addition (side: concat (e.g "MyString" + "MyOtherString" = "MyStringMyOtherString"))
 - // subtraction (side: subcat (e.g "HelloWorld" - "World" = "Hello"))
 * // multiplication 
@@ -71,8 +72,9 @@ class MyOtherClass extends MyClass:
 // class methods
 
 class MyMethodClass:
-   static k():
+   static kl():
      // do something
+
 
 
 // data structures
@@ -80,14 +82,17 @@ class MyMethodClass:
 // enum (e.g to define states)
 
 enumeration.newEnum<name: i> = {state_0 = 0} // this creates a new enum named 'i' and then gives it state_0 equal to 0 (up to 20 states per enum)
-
+g = {} // enum, no limit
 // array
 
 array.newArray<name: k> = ['M',"MyString",1,1.0] // this creates a new array named 'k' and then gives it, a char, string, int and float, arrays are allowed to mix types (up to 10 members per array)
+r = [] // array (no limit)
+// object
+l:
 
 // for loop
 
-for x, x in range(0, 100):
+for vx, vx in range(0, 100):
  // do something
 
 
@@ -102,7 +107,6 @@ foreach k, k.members in range(0, 2):
 struct MyStruct:
  x = 1,
  j = "1"
-
 
 
 // imports
@@ -126,8 +130,12 @@ std.algorithm.aes256(/*value here*/, rand(0, 256)) // creates an aes-256 key
 
 // text
 
-std.regexp(/ /*Regexp expression here (e.g A-Za-z0-9)*/ /)
+std.regexp(/*Regexp expression here (e.g A-Za-z0-9*/)
 std.replace(/*string variable to change here*/, /*swap string here*/) // swap string is the string that replaces the string variable to change, here with replace it replaces only the first instance of this string
 std.replaceAll(/*string variable to change*/, /*swap string here*/) // swap string is the string that replaces the string variable to change, here with replaceAll it replaces every instance of this string
 
+// for loop in more detail
 
+for /*var*/ //this is the init step
+
+for /*var*/, /*var*/ in range(/*low int*/, /*high int (-- via - the int)*/): // this the usage step
