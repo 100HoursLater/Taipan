@@ -140,10 +140,15 @@ for /*var*/ //this is the init step
 
 for /*var*/, /*var*/ in range(/*low int*/, /*high int (-- via - the int)*/): // this the usage step
 
+
+
 // complete for loop:
 
 for x, x in range(0, 100): // this is ++
    // do something
 
 for x, x in range(0, -100): // this is --
+   // do something
+
+for x, x in range(100, 0): // this is --
    // do something
