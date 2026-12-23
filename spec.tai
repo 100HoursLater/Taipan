@@ -145,5 +145,5 @@ for /*var*/, /*var*/ in range(/*low int*/, /*high int (-- via - the int)*/): // 
 for x, x in range(0, 100): // this is ++
    // do something
 
-for x, x in range(0 -100): // this is --
+for x, x in range(0, -100): // this is --
    // do something
