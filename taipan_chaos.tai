@@ -33,7 +33,7 @@ class wtf:
             supercalifridgelisticexpiallahwhydididesignitlikethis:
                 // param
                 roughyBuffalo:
-                    roughyBuffalo = 1 // the param now has a value making it  a variable, but its also an object param so it cannot have a value inheriently... shrodingers buffalo here folks
+                    roughyBuffalo = 1 // the param now has a value making it a variable, but its also an object param so it cannot have a value inheriently... shrodingers buffalo here folks
     
     class for_loop_chaos:
         for i = 1, i in range(i,i):
