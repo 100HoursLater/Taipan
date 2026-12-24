@@ -1,0 +1,32 @@
+d = import "MyPackage"
+f = import "std"
+
+if d == null:
+    import "MyPackage":
+        'MyLibrary'
+if f == null: 
+    import "std":
+        'taipan'
+
+
+
+class Example:
+    myHelper():
+        struct info:
+            arr = [1.0,2.0,3.0]
+            direction = {x,y,z}
+            vec3 = {direction.x = 0.0,{direction.y = 0.0,{direction.z = 0.0}}}
+    
+    static calc(i = myHelper().info, intensity_low = 0, intensity_high = 0):
+        for i.arr, i.arr in range(intensity_low, intensity_high):
+            for i.direction.x, i.direction.x in range(intensity_low, intensity_high):
+                print("direction.x updated!", i.direction.x)
+            
+            for i.direction.y, i.direction.y in range(intensity_low, intensity_high):
+                print("direction.y updated!", i.direction.y)
+
+            for i.direction.z, i.direction.z in range(intensity_low, intensity_high):
+                print("direction.z updated!", i.direction.z)
+
+
+        
