@@ -1,0 +1,46 @@
+// @region: import guard 
+r = import "std"
+
+if r == null:
+    import "std":
+        'taipan'
+// @end_region: import gaurd
+
+class clear_and_good:
+    x = 0 // int32
+    x += 1 // x = 1
+
+    f = "" // string
+    f *= 3 // int32, f = 3
+
+
+class wtf:
+    xx = 0 // int32
+    xx + 1 // xx = 2 (1 + 1), int32
+
+    fc = "" // string
+    fc * 3 // int32, fc = 9 (3 * 3) 
+    fg = 1.0
+    -fg + 7 // int32, null = 7 (crash will happen)
+
+    class even_worse:
+        g = {}.null // the enum is now just null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+        e = [1,1.0,"sting",'pop']
+        e.slice(5).grab(5, str) // this grabs sting string, however, if we play with this a little more
+        e.slice(5).grab(+5, str) // this now fills the array with new strings with the word sting in them, 5 times exact and then grabs them at your pleasure
+
+        class object_crying:
+            supercalifridgelisticexpiallahwhydididesignitlikethis:
+                // param
+                roughyBuffalo:
+                    roughyBuffalo = 1 // the param now his a value making it  a variable, but its also an object param so it cannot have a value inheriently... shrodingers buffalo here folks
+    
+    class for_loop_chaos:
+        for i = 1, i in range(i,i):
+            // this will now loop forever because it keeps going up
+        
+        for m * 3.0 / 5.0, m in range(100, 0):
+            // lets do that maths:
+            /*
+             m has no value initally, * 3.0, gives it a value of 9.0 (= 3.0 * 3.0 = 9.0), divide that by 5.0 = 1.8 
+            */
