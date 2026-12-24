@@ -4,7 +4,8 @@
 
 // this is a single line comment
 
-/* this
+/* 
+   this
    is 
    a
    multi
@@ -90,6 +91,15 @@ r = [] // array (no limit)
 // object
 l:
 
+// full object example
+
+MyObject:
+   MyParam:
+      w = 1,
+      u = 2.0
+
+// MyObject.MyParam
+
 // for loop
 
 for vx, vx in range(0, 100):
@@ -136,7 +146,7 @@ std.replaceAll(/*string variable to change*/, /*swap string here*/) // swap stri
 
 // for loop in more detail
 
-for /*var*/ //this is the init step
+for /*var*///this is the init step
 
 for /*var*/, /*var*/ in range(/*low int*/, /*high int (-- via - the int)*/): // this the usage step
 
