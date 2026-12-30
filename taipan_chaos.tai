@@ -24,7 +24,7 @@ class wtf:
     -fg + 7 // int32, null = 7 (crash will happen)
 
     class even_worse:
-        g = {}.null // the enum is now just null, null, null, null, null, null, null, null, null, null, null, null, null, null, null
+        g = {}.null // the enum is now just null, null, null, null, null, null, null, null, null, null, null, null, null, null, null (even if the enum has members, it overwrites them to null)
         e = [1,1.0,"sting",'pop']
         e.slice(5).grab(5, str) // this grabs sting string, however, if we play with this a little more
         e.slice(5).grab(+5, str) // this now fills the array with new strings with the word sting in them, 5 times exact and then grabs them at your pleasure
@@ -33,7 +33,7 @@ class wtf:
             supercalifridgelisticexpiallahwhydididesignitlikethis:
                 // param
                 roughyBuffalo:
-                    roughyBuffalo = 1 // the param now has a value making it a variable, but its also an object param so it cannot have a value inheriently... shrodingers buffalo here folks
+                    roughyBuffalo = 1 // the param now his a value making it  a variable, but its also an object param so it cannot have a value inheriently... shrodingers buffalo here folks
     
     class for_loop_chaos:
         for i = 1, i in range(i,i):
