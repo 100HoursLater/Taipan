@@ -21,7 +21,6 @@ class wtf:
     fc = "" // string
     fc * 3 // int32, fc = 9 (3 * 3) 
     fg = 1.0
-    -fg + 7 // int32, null = 7 (crash will happen)
 
     class even_worse:
         g = {}.null // the enum is now just null, null, null, null, null, null, null, null, null, null, null, null, null, null, null (even if the enum has members, it overwrites them to null)
